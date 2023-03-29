@@ -1,5 +1,8 @@
-# 📝 Definitions of done
+⚠️ Deze wiki pagina gaat over sprint 7 - connect-your-tribe-squad-page, NIET the-web-is-for-everyone-interactive-functionality. <br />
+⚠️ Repo sprint 7: https://github.com/Robin1224/Squadpage-FDND
 
+***
+# 📝 Definitions of done
 
 ## ✅ Je hebt een squad page ontworpen en gemaakt met Node en de WHOIS API
 
