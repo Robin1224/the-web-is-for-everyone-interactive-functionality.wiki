@@ -2,10 +2,8 @@
 ⚠️ Repo sprint 8: https://github.com/Robin1224/server-side-rendering <br>
 ⚠️ Omdat ik veel heb gemist in deze sprint, zullen veel van de gedragscriteria en definitions of done komen uit de repo en code van the-web-is-for-everyone-interactive-functionality
 
-***
 # 📝 Definitions of done
 
-***
 ## ✅ Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
 
 Eerst heb ik een website ontwerp geschetst:
@@ -43,14 +41,14 @@ app.listen(3000, () => { // starting the server and listening on port 3000
   console.log("Server is running on port 3000");
 });
 ```
-
 ***
+
 ## ✅ Je website is online gepubliceerd
 
 De website is gepubliceerd via cyclic, en is te vinden op:
 https://blushing-gray-firefly.cyclic.app/
-
 ***
+
 ## ❎ Je hebt je proces bijgehouden in de Wiki
 
 Helaas genoeg heb ik mijn proces niet goed genoeg bijgehouden in de Wiki, wat natuurlijk betekent dat ik bewijslast misgelopen ben. Hier probeer ik in sprint 9 beter op te letten, en meer consistent in te zijn.
