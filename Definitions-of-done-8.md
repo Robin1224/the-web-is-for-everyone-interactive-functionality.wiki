@@ -6,6 +6,7 @@
 
 <br>
 <br>
+
 ## ✅ Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
 
 Eerst heb ik een website ontwerp geschetst:
@@ -46,6 +47,7 @@ app.listen(3000, () => { // starting the server and listening on port 3000
 
 <br>
 <br>
+
 ## ✅ Je website is online gepubliceerd
 
 De website is gepubliceerd via cyclic, en is te vinden op:
@@ -53,12 +55,14 @@ https://blushing-gray-firefly.cyclic.app/
 
 <br>
 <br>
+
 ## ❎ Je hebt je proces bijgehouden in de Wiki
 
 Helaas genoeg heb ik mijn proces niet goed genoeg bijgehouden in de Wiki, wat natuurlijk betekent dat ik bewijslast misgelopen ben. Hier probeer ik in sprint 9 beter op te letten, en meer consistent in te zijn.
 
 <br>
 <br>
+
 ## ✅ Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
 
 Tijdens de analysefase heb ik meerdere methoden toegepast. Zo hebben we als groep bijvoorbeeld samen met de opdrachtgever gezeten en zijn we via Miro een aantal designs langsgegaan die de opdrachtgever al had gekregen, wat zij ervan vonden, en daarmee kregen wij een idee van hoe de website er uiteindelijk uit zal moeten zien.
@@ -69,6 +73,7 @@ Daarnaast heb ik voor mezelf de huisstijl goed doorgenomen, waarbij de living st
 
 <br>
 <br>
+
 ## ✅ Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
 
 In de ontwerpfase heb ik vooral veel geschetst, zo heb ik bijvoorbeeld wireframes gemaakt, ontwerpen uitgewerkt, breakdown schetsen getekend en bepaalde lastige layouts systematisch voor mezelf uitgeschetst.
@@ -78,6 +83,7 @@ In de ontwerpfase heb ik vooral veel geschetst, zo heb ik bijvoorbeeld wireframe
 
 <br>
 <br>
+
 ## ❎ Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en technieken hebt ingezet om het ontwerp te realiseren
 
 Helaas heb ik vanwege tijdnood niet veel client-side methoden en technieken kunnen toepassen. Server-side is dit echter wel gelukt.
