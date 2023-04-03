@@ -1,5 +1,4 @@
 ⚠️ Deze wiki pagina gaat over sprint 8 - `server-side-rendering`, NIET `the-web-is-for-everyone-interactive-functionality`. <br>
-⚠️ Repo sprint 8: https://github.com/Robin1224/server-side-rendering <br>
 ⚠️ Omdat ik veel heb gemist in deze sprint, zullen veel van de gedragscriteria en definitions of done komen uit de repo en code van `the-web-is-for-everyone-interactive-functionality`
 
 # 📝 Definitions of done
